@@ -1,0 +1,52 @@
+Ayushi Jigneshkumar Modi
+Dallas, TX | +1(682)-240-5090 | ayushimodi818@gmail.com | linkedin.com/in/modi-ayushi
+Education
+The University of Texas at Arlington Master of Computer Science Gujarat Technological University Bachelor of Engineering in Computer Engineering Relevant Coursework
+Aug 2024 – May 2026
+CGPA: 3.67/4.00
+Aug 2020 – May 2024
+CGPA: 3.9/4.00
+Operating Systems, Computer Architecture, Algorithms, Machine Learning, Networking, Web Application Development,
+Cloud Computing, Distributed Systems, Database Systems, Software Engineering, Data Structures
+Work Experience
+SPECTRICS SOLUTIONS | Software Engineer Intern Nov 2023 – Jun 2024
+• Worked on the server-side backend of a travel and accommodation system using Java, Spring Boot, and Gradle.
+• Implemented a modular Search API leveraging the Strategy Pattern and Dijkstra’s Algorithm to recommend
+cost-effective nearby trips.
+• Unit tested components with JUnit; the new Search API improved traffic by 15% and was shipped in the latest
+product version.
+• Collaborated closely in an on-site, Agile team environment in Ahmedabad, India.
+WEBNYS TECHNOLOGIES | Software Engineering Intern Aug 2023 – Oct 2023
+• Developed an AI assistant offering personalized recommendations using Named Entity Recognition (NER) and
+Logistic Regression.
+• Built scalable backend APIs with Flask/Django and integrated spaCy and Scikit-learn for inference services.
+• Deployed the application using Docker and GitHub Actions, achieving a 15% increase in user engagement and
+accuracy.
+Projects
+Data Pipeline Development
+• Engineered a robust data pipeline to ingest and process complex datasets into MySQL using AWS Lambda, S3,
+and IAM.
+• Designed and implemented a Microservice architecture with RESTful APIs using Spring Boot (Java) to efficiently
+query and manage the data.
+Scalable Image Detection System
+• Designed a low-latency image detection platform using Python and Raspberry Pi, integrated with a pre-trained
+ML model to support real-time inference at the edge.
+• Architected asynchronous, fault-tolerant data pipelines using AWS SQS, Lambda, S3, DynamoDB, simulating
+production-scale cloud telemetry.
+• Provided documentation, performance reports, and onboarding materials for deployment readiness.
+Netflix Ratings Analysis Using Apache Spark 2nd Semester, MS in Computer Science
+• Designed and executed a large-scale data analytics pipeline on EXPANSE SDSC using Apache Spark to process
+and analyze millions of Netflix ratings and metadata from CSV/JSON files.
+• Completed during the second semester of Master’s coursework, covering the full Software Development Life
+Cycle (SDLC) including planning, system design, implementation, and testing.
+• Optimized performance and data throughput by tuning Spark configurations and leveraging distributed file handling
+on the EXPANSE cluster.
+Technical Skills
+Programming Languages: Java, Python, JavaScript, C++, C
+Development Methodologies: Agile/Scrum, SDLC, CI/CD, Test-Driven Development (TDD)
+Cloud Platforms: Microsoft Azure (Resource Manager, Functions, Storage, Azure AI), AWS (Lambda, S3, EC2, IAM)
+Distributed Systems & Infrastructure: Microservices, REST APIs, Serverless Architectures, Docker, Kubernetes,
+Terraform, Linux
+Monitoring & DevOps: GitHub Actions (CI/CD), Prometheus, Grafana, Git, Unit & Integration Testing,
+Deployment Automation
+AI/ML & Data Analytics: Azure AI, OpenAI APIs, Scikit-learn, spaCy, NumPy, Pandas; Data Formats: JSON, CSV
