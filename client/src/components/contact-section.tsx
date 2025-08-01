@@ -84,7 +84,7 @@ export default function ContactSection() {
                 className="bg-primary hover:bg-blue-700 text-white font-medium"
                 asChild
               >
-                <a href="/api/resume/download">
+                <a href="/Ayushi_Jigneshkumar_Modi_Resume.pdf" download>
                   <Download className="w-4 h-4 mr-2" />
                   Download Resume
                 </a>

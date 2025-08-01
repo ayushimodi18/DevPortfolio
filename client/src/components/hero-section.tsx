@@ -80,7 +80,7 @@ export default function HeroSection() {
                 className="border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-3 font-medium"
                 asChild
               >
-                <a href="/api/resume/download">
+                <a href="/Ayushi_Jigneshkumar_Modi_Resume.pdf" download>
                   <Download className="w-4 h-4 mr-2" />
                   Download Resume
                 </a>
@@ -94,8 +94,12 @@ export default function HeroSection() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.5, duration: 0.8 }}
           >
-            <div className="w-80 h-80 bg-gradient-to-br from-blue-400 to-cyan-400 rounded-full flex items-center justify-center shadow-2xl">
-              <User className="text-white text-6xl" />
+            <div className="w-80 h-80 rounded-full overflow-hidden shadow-2xl border-4 border-white">
+              <img 
+                src="/profile-photo.svg" 
+                alt="Ayushi Jigneshkumar Modi"
+                className="w-full h-full object-cover"
+              />
             </div>
           </motion.div>
         </div>

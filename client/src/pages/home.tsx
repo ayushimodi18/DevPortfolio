@@ -32,7 +32,8 @@ export default function Home() {
         transition={{ delay: 1 }}
       >
         <a 
-          href="/api/resume/download" 
+          href="/Ayushi_Jigneshkumar_Modi_Resume.pdf" 
+          download 
           className="bg-primary hover:bg-blue-700 text-white p-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-200 group"
         >
           <motion.svg

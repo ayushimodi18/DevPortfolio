@@ -1,0 +1,36 @@
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="highlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#f1f5f9;stop-opacity:0.8" />
+    </linearGradient>
+  </defs>
+  <circle cx="160" cy="160" r="160" fill="url(#gradient)"/>
+  
+  <!-- Professional avatar -->
+  <g transform="translate(160, 160)">
+    <!-- Head -->
+    <circle cx="0" cy="-45" r="38" fill="url(#highlight)"/>
+    
+    <!-- Hair -->
+    <path d="M -35 -75 Q -45 -85 -20 -90 Q 0 -95 20 -90 Q 45 -85 35 -75 Q 30 -65 25 -60 Q 20 -75 0 -80 Q -20 -75 -25 -60 Q -30 -65 -35 -75 z" fill="url(#highlight)" opacity="0.7"/>
+    
+    <!-- Shoulders/Body -->
+    <ellipse cx="0" cy="25" rx="55" ry="65" fill="url(#highlight)"/>
+    
+    <!-- Professional blazer -->
+    <path d="M -45 -5 Q -50 -15 -55 -5 L -55 80 Q -55 85 -50 85 L 50 85 Q 55 85 55 80 L 55 -5 Q 50 -15 45 -5 L 25 8 Q 15 -12 0 -12 Q -15 -12 -25 8 Z" fill="url(#highlight)" opacity="0.8"/>
+    
+    <!-- Collar -->
+    <path d="M -18 -8 L -30 8 L -18 18 L 0 8 L 18 18 L 30 8 L 18 -8 Q 10 -12 0 -12 Q -10 -12 -18 -8 Z" fill="url(#highlight)" opacity="0.9"/>
+    
+    <!-- Subtle facial features -->
+    <circle cx="-12" cy="-50" r="2" fill="#3B82F6" opacity="0.6"/>
+    <circle cx="12" cy="-50" r="2" fill="#3B82F6" opacity="0.6"/>
+    <path d="M -8 -42 Q 0 -40 8 -42" stroke="#3B82F6" stroke-width="1.5" opacity="0.5" fill="none"/>
+  </g>
+</svg>

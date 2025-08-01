@@ -46,7 +46,7 @@ export default function Navigation() {
             className="font-bold text-xl text-secondary"
             whileHover={{ scale: 1.05 }}
           >
-            Ayushi Modi
+            Ayushi Jigneshkumar
           </motion.div>
           
           {/* Desktop Navigation */}
