@@ -96,7 +96,7 @@ export default function HeroSection() {
           >
             <div className="w-80 h-80 rounded-full overflow-hidden shadow-2xl border-4 border-white">
               <img 
-                src="/profile-photo.svg" 
+                src="/profile-photo.jpg" 
                 alt="Ayushi Jigneshkumar Modi"
                 className="w-full h-full object-cover"
               />
